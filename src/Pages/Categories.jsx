@@ -7,65 +7,146 @@ export default function Categories() {
 
       <div className="categories-header">
 
-        <p className="categories-label">SHOP BY CATEGORY </p>
+        <p className="categories-label">
+          SHOP BY CATEGORY
+        </p>
 
-        <h1>Explore Categories</h1>
+        <h1>
+          Explore Categories
+        </h1>
 
-        <p>Find the products you need from our different categories.</p>
-    </div>
+        <p>
+          Find the products you need from our different categories.
+        </p>
+
+      </div>
 
 
       <div className="categories-grid">
 
         <Link
-          to="/products?category=electronics"className="category-card">
+          to="/products?category=beauty"
+          className="category-card"
+        >
+
+          <div className="category-icon">💄</div>
+
+          <h2>
+            Beauty
+          </h2>
+
+          <p>
+            Beauty and personal care products.
+          </p>
+
+          <span>
+            View Products →
+          </span>
+
+        </Link>
+
+
+        <Link
+          to="/products?category=fragrances"
+          className="category-card"
+        >
+
+          <div className="category-icon">🌸</div>
+
+          <h2>
+            Fragrances
+          </h2>
+
+          <p>
+            Find fragrances for every occasion.
+          </p>
+
+          <span>
+            View Products →
+          </span>
+
+        </Link>
+
+
+        <Link
+          to="/products?category=furniture"
+          className="category-card"
+        >
+
+          <div className="category-icon">🛋️</div>
+
+          <h2>
+            Furniture
+          </h2>
+
+          <p>
+            Stylish furniture for your home.
+          </p>
+
+          <span>
+            View Products →
+          </span>
+
+        </Link>
+
+
+        <Link
+          to="/products?category=groceries"
+          className="category-card"
+        >
+
+          <div className="category-icon">🛒</div>
+
+          <h2>
+            Groceries
+          </h2>
+
+          <p>
+            Everyday grocery products at great prices.
+          </p>
+
+          <span>
+            View Products →
+          </span>
+
+        </Link>
+
+
+        <Link
+          to="/products?category=smartphones"
+          className="category-card"
+        >
+
+          <div className="category-icon">📱</div>
+
+          <h2>
+            Smartphones
+          </h2>
+
+          <p>
+            Latest smartphones and mobile products.
+          </p>
+
+          <span>
+            View Products →
+          </span>
+
+        </Link>
+
+
+        <Link
+          to="/products?category=laptops"
+          className="category-card"
+        >
 
           <div className="category-icon">💻</div>
 
-          <h2>Electronics</h2>
-
-          <p>Mobiles, laptops and electronic accessories.</p>
-
-          <span>View Products →</span>
-
-        </Link>
-
-
-        <Link
-          to="/products?category=jewelery"className="category-card">
-
-          <div className="category-icon">💍</div>
-
-          <h2>Jewellery</h2>
-
-          <p>Beautiful jewellery for every occasion.</p>
-
-          <span>View Products →</span>
-
-        </Link>
-
-
-        <Link to="/products?category=men's clothing"className="category-card">
-
-          <div className="category-icon">👕</div>
-
-          <h2>Men's Clothing</h2>
-
-          <p>Stylish clothing and fashion for men.</p>
-
-          <span>View Products →</span>
-
-        </Link>
-
-        <Link
-          to="/products?category=women's clothing"className="category-card">
-
-          <div className="category-icon">👗</div>
-
-          <h2>Women's Clothing</h2>
+          <h2>
+            Laptops
+          </h2>
 
           <p>
-            Trendy clothing and fashion for women.
+            Laptops for work, study and everyday use.
           </p>
 
           <span>

@@ -13,7 +13,7 @@ export default function ProductDetails() {
     loading,
     error
   } = useFetch(
-    `https://fakestoreapi.com/products/${id}`
+    `https://dummyjson.com/products/${id}`
   );
 
   const { dispatch } = useContext(CartContext);
@@ -40,7 +40,7 @@ export default function ProductDetails() {
   }
 
 
-  if (error) {
+  if (error || !product) {
     return (
       <div className="product-details-message">
 
@@ -71,7 +71,7 @@ export default function ProductDetails() {
         <div className="product-details-image">
 
           <img
-            src={product.image}
+            src={product.thumbnail}
             alt={product.title}
           />
 
@@ -89,9 +89,7 @@ export default function ProductDetails() {
           </h1>
 
           <p className="details-rating">
-            ⭐ {product.rating.rate}
-            {" "}
-            ({product.rating.count} reviews)
+            ⭐ {product.rating}
           </p>
 
           <h2 className="details-price">

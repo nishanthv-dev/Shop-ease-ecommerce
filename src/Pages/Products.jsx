@@ -23,14 +23,13 @@ export default function Products() {
   const category =
     searchParams.get("category") || "";
 
-
-  const {
-    data,
-    loading,
-    error
-  } = useFetch(
-    "https://fakestoreapi.com/products"
-  );
+const {
+  data,
+  loading,
+  error
+} = useFetch(
+  "https://dummyjson.com/products?limit=0"
+);
 
 
   const handleSearch = (e) => {
@@ -62,7 +61,7 @@ export default function Products() {
   };
 
 
-  let filteredProducts = data;
+let filteredProducts = data.products || [];
 
 
   if (search) {

@@ -61,13 +61,15 @@ export default function Cart() {
               >
 
                 <img
-                  src={product.image}
+                  src={product.thumbnail}
                   alt={product.title}
                 />
 
                 <div>
 
-                  <h2>{product.title}</h2>
+                  <h2>
+                    {product.title}
+                  </h2>
 
                   <p>
                     ₹{Math.round(product.price * 85)}
@@ -99,7 +101,12 @@ export default function Cart() {
           </button>
 
 
-         <Link to="/checkout"className="proceed-checkout-button">Proceed to Checkout</Link>
+          <Link
+            to="/checkout"
+            className="proceed-checkout-button"
+          >
+            Proceed to Checkout
+          </Link>
 
         </div>
 

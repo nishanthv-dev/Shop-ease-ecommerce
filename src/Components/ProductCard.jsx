@@ -8,7 +8,7 @@ export default function ProductCard({ product }) {
 
       <div className="product-image-box">
 
-        <img src={product.image} alt={product.title} />
+        <img src={product.thumbnail} alt={product.title} />
 
       </div>
 

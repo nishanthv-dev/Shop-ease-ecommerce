@@ -4,9 +4,6 @@ import { Link } from "react-router-dom";
 export default function Home() {
   return (
     <div className="home-page">
-
-      {/* Hero Section */}
-
       <div className="home-hero">
 
         <div className="home-content">
@@ -62,9 +59,6 @@ export default function Home() {
 
       </div>
 
-
-      {/* Features */}
-
       <div className="home-features">
 
         <div className="feature-card">
@@ -118,9 +112,6 @@ export default function Home() {
         </div>
 
       </div>
-
-
-      {/* Shopping Section */}
 
       <div className="home-bottom">
 
